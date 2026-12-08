@@ -1,10 +1,9 @@
 libnvimgcodec:
-  - "0.9.*"
+  - ">=0.10.1,<0.11.0"
 libnvcomp:
-  - "5.3.0.*"
-# DALI 2.4.0 targets the CV-CUDA 0.16 API (0.17 changed nvcv handle construction).
+  - "6.0.*"
 libcvcuda:
-  - "0.16.*"
+  - "0.19.*"
 # https://github.com/NVIDIA/DALI/tree/main/third_party
 libboost_headers:
  - "1.92"
@@ -19,7 +18,7 @@ packaging:
   - "<=26.3"
 libcst:
   - ">=1.8,<2.0"
-# https://github.com/NVIDIA/DALI/blob/v2.4.0/pyproject.toml
+# https://github.com/NVIDIA/DALI/blob/v2.5.0/pyproject.toml
 black:
   - "26.*"
 # DALI uses only numpy Python API (no C ABI) - no runtime pinning needed
