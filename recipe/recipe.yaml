@@ -1,15 +1,16 @@
 # TODO: Update package pinnings in conda_build_config for every release
 schema_version: 1
 context:
-  version: "2.4.0"
+  version: "2.5.0"
 
 recipe:
   name: nvidia-dali
   version: ${{ version }}
 
 source:
-  - url: https://github.com/NVIDIA/DALI/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 1bf98d3532fee5345a93bdf3dc1167820ba4d3f4e98697b899d5d5a09a8a069f
+  # Fill in the official v2.5.0 source archive URL and checksum when the release is published.
+  - url: TODO
+    sha256: TODO
     patches:
       - patches/0007-BLD-Use-pre-build-cvcuda-instead-of-submodule.patch
   - url: https://github.com/cocodataset/cocoapi/archive/8c9bcc3cf640524c4c20a9c40e89cb6a2f2fa0e9.tar.gz
@@ -20,7 +21,7 @@ source:
     target_directory: third_party/ffts
 
 build:
-  number: 4
+  number: 0
   skip:
     - cuda_compiler_version == "None"
     - win
