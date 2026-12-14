@@ -39,13 +39,13 @@ libboost_headers:
 libcst:
 - '>=1.8,<2.0'
 libcvcuda:
-- 0.16.*
+- 0.19.*
 libjpeg_turbo:
 - '3'
 libnvcomp:
-- 5.3.0.*
+- 6.0.*
 libnvimgcodec:
-- 0.9.*
+- '>=0.10.1,<0.11.0'
 libopencv:
 - 4.13.*
 libprotobuf:
